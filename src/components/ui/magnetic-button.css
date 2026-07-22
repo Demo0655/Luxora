@@ -1,0 +1,41 @@
+.magnetic-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.1rem 2.4rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  transition: color 0.35s var(--ease-luxury), border-color 0.35s var(--ease-luxury);
+  white-space: nowrap;
+}
+
+.magnetic-btn span {
+  position: relative;
+  z-index: 1;
+}
+
+.magnetic-btn--solid {
+  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+  color: var(--ink-raised);
+  border: 1px solid transparent;
+}
+
+.magnetic-btn--solid:hover {
+  filter: brightness(1.08);
+}
+
+.magnetic-btn--outline {
+  color: var(--pearl);
+  border: 1px solid var(--ink-line);
+  background: transparent;
+}
+
+.magnetic-btn--outline:hover {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}

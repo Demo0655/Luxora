@@ -1,0 +1,40 @@
+.featured {
+  padding: clamp(5rem, 12vw, 10rem) var(--gutter) var(--section-y);
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.featured__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.featured__heading {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+  color: var(--pearl);
+  margin: 0.4rem 0 0;
+}
+
+.featured__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+@media (max-width: 1000px) {
+  .featured__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .featured__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,44 @@
+.luxury-cursor-dot,
+.luxury-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  will-change: transform;
+}
+
+.luxury-cursor-dot {
+  width: 5px;
+  height: 5px;
+  margin: -2.5px 0 0 -2.5px;
+  border-radius: 1px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+.luxury-cursor-ring {
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  opacity: 0.55;
+  transition: width 0.25s var(--ease-luxury), height 0.25s var(--ease-luxury),
+    margin 0.25s var(--ease-luxury), opacity 0.25s ease, border-color 0.25s ease;
+}
+
+.luxury-cursor-ring.is-active {
+  width: 54px;
+  height: 54px;
+  margin: -27px 0 0 -27px;
+  opacity: 0.9;
+  border-color: var(--pearl);
+}
+
+@media (pointer: coarse) {
+  .luxury-cursor-dot,
+  .luxury-cursor-ring {
+    display: none;
+  }
+}

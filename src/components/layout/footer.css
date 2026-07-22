@@ -1,0 +1,122 @@
+.footer {
+  padding: var(--section-y) var(--gutter) 2.5rem;
+  background:
+    linear-gradient(90deg, rgba(255, 253, 248, 0.94), rgba(255, 253, 248, 0.78)),
+    url("https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1800&q=80") center / cover;
+  max-width: 100%;
+}
+
+.footer__top {
+  max-width: 1600px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: var(--section-y);
+}
+
+.footer__heading {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: var(--pearl);
+  margin: 0.4rem 0 0;
+  max-width: 20ch;
+}
+
+.footer__form {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.footer__form input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--ink-line);
+  color: var(--pearl);
+  font-size: 0.9rem;
+  padding: 0.6rem 0.2rem;
+  min-width: 220px;
+}
+
+.footer__form input:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.footer .hairline {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.footer__grid {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding-top: var(--section-y);
+  display: grid;
+  grid-template-columns: 1.4fr repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.footer__mark {
+  font-family: var(--font-display);
+  letter-spacing: 0.3em;
+  font-size: 1rem;
+  color: var(--pearl);
+  margin: 0 0 0.6rem;
+}
+
+.footer__tag {
+  color: var(--pearl-dim);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.footer__col a {
+  color: var(--pearl-dim);
+  font-size: 0.85rem;
+  transition: color 0.25s ease;
+  width: fit-content;
+}
+
+.footer__col a:hover {
+  color: var(--gold);
+}
+
+.footer__label {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--silver);
+  margin: 0 0 0.2rem;
+}
+
+.footer__bottom {
+  max-width: 1600px;
+  margin: var(--section-y) auto 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--silver);
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--ink-line);
+}
+
+@media (max-width: 760px) {
+  .footer__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer__bottom {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

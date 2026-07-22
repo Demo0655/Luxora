@@ -1,0 +1,68 @@
+// Swap these remote editorial images for owned product photography when ready.
+export const FEATURED = [
+  {
+    id: "solitaire-vow",
+    name: "The Vow Solitaire",
+    category: "Engagement Ring",
+    metal: "18k Yellow Gold",
+    price: "$8,400",
+    tone: "gold",
+    image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=82",
+  },
+  {
+    id: "meridian-necklace",
+    name: "Meridian Necklace",
+    category: "Necklace",
+    metal: "Rose Gold, Diamond Pavé",
+    price: "$5,150",
+    tone: "rose",
+    image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=82",
+  },
+  {
+    id: "orbit-bangle",
+    name: "Orbit Bangle",
+    category: "Bangle",
+    metal: "Platinum",
+    price: "$3,900",
+    tone: "silver",
+    image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=82",
+  },
+  {
+    id: "lumiere-earrings",
+    name: "Lumière Drops",
+    category: "Earrings",
+    metal: "18k White Gold",
+    price: "$4,600",
+    tone: "silver",
+    image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=82",
+  },
+  {
+    id: "atlas-watch",
+    name: "Atlas Timepiece",
+    category: "Watch",
+    metal: "Rose Gold, Sapphire Crystal",
+    price: "$12,200",
+    tone: "rose",
+    image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=82",
+  },
+  {
+    id: "halo-pendant",
+    name: "Halo Pendant",
+    category: "Pendant",
+    metal: "18k Yellow Gold",
+    price: "$2,980",
+    tone: "gold",
+    image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=82",
+  },
+];
+
+export const CATEGORIES = [
+  "Rings",
+  "Necklaces",
+  "Earrings",
+  "Bracelets",
+  "Bangles",
+  "Watches",
+  "Pendants",
+  "Bridal",
+];

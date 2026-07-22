@@ -1,0 +1,47 @@
+.about__timeline {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 var(--gutter) var(--section-y);
+}
+
+.about__timeline-row {
+  display: grid;
+  grid-template-columns: 180px 100px 1fr;
+  gap: 2rem;
+  padding: 1.4rem 0;
+  border-top: 1px solid var(--ink-line);
+  align-items: center;
+}
+
+.about__timeline-row:last-child {
+  border-bottom: 1px solid var(--ink-line);
+}
+
+.about__year {
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--gold);
+  font-size: 1.1rem;
+}
+
+.about__timeline-row p {
+  color: var(--pearl-dim);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 60ch;
+}
+
+.about__timeline-row img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--ink-line);
+}
+
+@media (max-width: 760px) {
+  .about__timeline-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
